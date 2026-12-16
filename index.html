@@ -180,4 +180,7 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(e){buyVis
 window.addEventListener('scroll',update,{passive:true}); update();
 })();
 </script>
+<script>
+document.querySelectorAll('a[href="#bgu-buy"]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();document.getElementById('bgu-buy').scrollIntoView({behavior:'smooth',block:'center'});});});
+</script>
 </body></html>
